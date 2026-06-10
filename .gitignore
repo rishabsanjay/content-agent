@@ -1,0 +1,5 @@
+.env
+.venv/
+__pycache__/
+output/posts.json
+.DS_Store
